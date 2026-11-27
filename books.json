@@ -6,10 +6,26 @@
   },
   "books": [
     {
+      "file": "築室覺_九月.pdf",
+      "title": "築室覺 九月"
+    },
+    {
       "file": "NEW YORK_JULY 2026.pdf",
       "title": "NEW YORK_2026",
       "subtitle": "New York New Detritus",
       "date": "JULY, 2026"
+    },
+    {
+      "file": "Portfolio_Y2_Spring_2026.pdf",
+      "title": "Portfolio_ Y2 Spring",
+      "subtitle": "Confucius Temple",
+      "date": "June, 2026"
+    },
+    {
+      "file": "Portfolio_Y1_Spring_2025.pdf",
+      "title": "Portfolio_Y1 Spring",
+      "subtitle": "From Canonical to Bricolage",
+      "date": "June, 2025"
     }
   ]
 }
